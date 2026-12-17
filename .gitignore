@@ -10,3 +10,4 @@ __pycache__/
 
 # Vercel's link to your project (created by the vercel command)
 .vercel/
+.vercel
