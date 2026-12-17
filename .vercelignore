@@ -1,0 +1,10 @@
+# Vercel only needs the finished website in public/.
+# Everything else stays on GitHub but isn't uploaded to Vercel.
+/.venv/
+/*.py
+/*.md
+/*.txt
+/template.html
+/photo.*
+/posts/
+/.github/

@@ -1,0 +1,12 @@
+# The project's virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Python's temporary files
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Vercel's link to your project (created by the vercel command)
+.vercel/
