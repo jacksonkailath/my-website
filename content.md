@@ -1,5 +1,5 @@
 # Bob Dylot
-Data analyst who turns messy spreadsheets into clear decisions.
+Scientist who turns messy spreadsheets into clear decisions.
 
 ## About
 I help small teams make sense of their numbers. For the last three years I've built reports and dashboards for retail and healthcare clients, and I'm happiest when a chart finally answers the question everyone was arguing about.
